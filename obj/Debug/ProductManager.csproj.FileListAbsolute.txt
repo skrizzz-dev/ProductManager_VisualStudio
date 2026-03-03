@@ -1,0 +1,13 @@
+C:\Users\USER\source\repos\ProductManager\ProductManager\bin\Debug\ProductManager.exe.config
+C:\Users\USER\source\repos\ProductManager\ProductManager\bin\Debug\ProductManager.exe
+C:\Users\USER\source\repos\ProductManager\ProductManager\bin\Debug\ProductManager.pdb
+C:\Users\USER\source\repos\ProductManager\ProductManager\bin\Debug\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\ProductManager\ProductManager\bin\Debug\System.Data.SqlClient.xml
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.ProductForm.resources
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.Properties.Resources.resources
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductM.F4B8B69F.Up2Date
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.exe
+C:\Users\USER\source\repos\ProductManager\ProductManager\obj\Debug\ProductManager.pdb
